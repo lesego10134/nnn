@@ -1,0 +1,180 @@
+/* Global Styles */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #121212;
+  color: #E0E0E0;
+  line-height: 1.6;
+  padding: 20px;
+  transition: background-color 0.3s ease;
+}
+
+a {
+  text-decoration: none;
+  color: #BB86FC;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #3700B3;
+}
+
+button {
+  background-color: #6200EE;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #3700B3;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #BB86FC;
+}
+
+header h2 {
+  font-size: 1.5rem;
+  color: #03DAC6;
+}
+
+/* Forms */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+input,
+button {
+  width: 100%;
+  max-width: 400px;
+  margin: 10px 0;
+}
+
+input[type="email"],
+input[type="password"],
+input[type="text"],
+input[type="number"] {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #BB86FC;
+  background-color: #1F1B24;
+  color: #E0E0E0;
+}
+
+input[type="radio"] {
+  margin-right: 5px;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #BB86FC;
+}
+
+th {
+  background-color: #3700B3;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #1F1B24;
+}
+
+/* Buttons */
+button {
+  background-color: #6200EE;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #3700B3;
+}
+
+/* Micro-Interactions */
+button,
+input[type="submit"] {
+  position: relative;
+  overflow: hidden;
+}
+
+button::before,
+input[type="submit"]::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 300%;
+  height: 300%;
+  background-color: #BB86FC;
+  transition: width 0.4s, height 0.4s, top 0.4s, left 0.4s;
+  border-radius: 50%;
+  z-index: 0;
+  transform: translate(-50%, -50%);
+}
+
+button:hover::before,
+input[type="submit"]:hover::before {
+  width: 0;
+  height: 0;
+  top: 50%;
+  left: 50%;
+}
+
+button span,
+input[type="submit"] span {
+  position: relative;
+  z-index: 1;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  header h2 {
+    font-size: 1.2rem;
+  }
+
+  table {
+    font-size: 0.9rem;
+  }
+
+  button {
+    padding: 8px 16px;
+  }
+}
